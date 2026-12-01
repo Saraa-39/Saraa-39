@@ -6,15 +6,22 @@
 </picture>
 </div>
 
-## The Mind Behind the Solutions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./section-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./section-about-light.svg">
+  <img src="./section-about-light.svg" alt="About Me" width="100%">
+</picture>
 
 ## From requirements to solutions.
 
 Application Specialist with a background in Computer Science and experience in healthcare IT, business requirements analysis, system implementation, and data analytics. Focused on transforming operational needs into practical, user-centered digital solutions.
 
----
 
-### 02 / PROFESSIONAL DOMAINS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./section-expertise-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./section-expertise-light.svg">
+  <img src="./section-expertise-light.svg" alt="Professional Expertise" width="100%">
+</picture>
 
 | 01 — Business Analysis | 02 — System Implementation |
 | :--- | :--- |
@@ -22,9 +29,12 @@ Application Specialist with a background in Computer Science and experience in h
 | **03 — Data & Analytics** | **04 — Healthcare Technology** |
 | Business intelligence · Visualization · Reporting | Digital health · Workflow design · Operational improvement |
 
----
 
-### 03 / TECHNOLOGY STACK
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./section-technology-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./section-technology-light.svg">
+  <img src="./section-technology-light.svg" alt="Technology Stack" width="100%">
+</picture>
 
 **Data Analytics & Business Intelligence**
 
@@ -66,9 +76,12 @@ Application Specialist with a background in Computer Science and experience in h
   <img src="./tools-5-light.svg" alt="Flutter, Firebase, Wix, Vercel, VS Code, GitHub">
 </picture>
 
----
 
-### 04 / SELECTED WORK
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./section-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./section-projects-light.svg">
+  <img src="./section-projects-light.svg" alt="Featured Projects" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./equipsync-dark.svg">
@@ -88,8 +101,11 @@ An interactive prototype exploring equipment readiness validation, requests and 
 
 [Explore Live Demo](https://saraa-39.github.io/EquipSync/) · [View Source Code](https://github.com/Saraa-39/EquipSync)
 
----
 
-**Let's build meaningful solutions.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./section-connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./section-connect-light.svg">
+  <img src="./section-connect-light.svg" alt="Let's Connect" width="100%">
+</picture>
 
 [Connect on LinkedIn](https://www.linkedin.com/in/sarah-alamer-b68410211) · Riyadh, Saudi Arabia

@@ -6,7 +6,7 @@
 </picture>
 </div>
 
-### 01 / THE PROFILE
+## The Mind Behind the Solutions
 
 ## From requirements to solutions.
 

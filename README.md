@@ -1,14 +1,12 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Sarah Alamer" />
+  <img src="./header.svg" width="100%" alt="Sarah Alamer — Business thinking. Technical execution." />
 </div>
 
 ### 01 / THE PROFILE
 
 ## From requirements to solutions.
 
-Application Specialist with a background in Computer Science and experience in healthcare IT, business requirements analysis, system implementation, and data analytics.
-
-Focused on transforming operational needs into practical, user-centered digital solutions.
+Application Specialist with a background in Computer Science and experience in healthcare IT, business requirements analysis, system implementation, and data analytics. Focused on transforming operational needs into practical, user-centered digital solutions.
 
 ---
 
@@ -36,7 +34,7 @@ Focused on transforming operational needs into practical, user-centered digital 
 
 ### 04 / SELECTED WORK
 
-<img src="./equipsync.svg" width="100%" alt="EquipSync" />
+<a href="https://github.com/Saraa-39/EquipSync"><img src="./equipsync.svg" width="100%" alt="EquipSync — Beyond Availability. Built for Readiness." /></a>
 
 **Smart Medical Equipment Management & Coordination Platform**
 

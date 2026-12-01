@@ -26,33 +26,55 @@ Application Specialist with a background in Computer Science and experience in h
 
 ### 03 / TECHNOLOGY STACK
 
-**Analytics & Business Intelligence**
+**Data Analytics & Business Intelligence**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./tools-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./tools-1-light.svg">
-  <img src="./tools-1-light.svg" alt="Power BI, Microsoft Excel, Dimensional Insight, Google Sheets, Chart.js">
+  <img src="./tools-1-light.svg" alt="Power BI, Dimensional Insight, Microsoft Excel, Google Sheets, Chart.js">
 </picture>
 
-**Web & Prototyping — project technologies**
+**Enterprise Applications**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./tools-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./tools-2-light.svg">
-  <img src="./tools-2-light.svg" alt="HTML, CSS, JavaScript, TypeScript, VS Code, GitHub">
+  <img src="./tools-2-light.svg" alt="Epicor ERP">
 </picture>
 
+**Business Analysis & Collaboration**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./tools-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./tools-3-light.svg">
+  <img src="./tools-3-light.svg" alt="Miro, Microsoft Office Suite">
+</picture>
+
+**Development & Programming**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./tools-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./tools-4-light.svg">
+  <img src="./tools-4-light.svg" alt="SQL, Python, HTML, CSS, JavaScript, TypeScript, Dart">
+</picture>
+
+**Platforms & Development Tools**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./tools-5-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./tools-5-light.svg">
+  <img src="./tools-5-light.svg" alt="Flutter, Firebase, Wix, Vercel, VS Code, GitHub">
+</picture>
 
 ---
 
 ### 04 / SELECTED WORK
 
-<a href="https://github.com/Saraa-39/EquipSync">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./equipsync-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./equipsync-light.svg">
-  <img src="./equipsync-light.svg" alt="EquipSync" width="100%">
-</picture></a>
+  <img src="./equipsync-light.svg" alt="EquipSync — Beyond Availability. Built for Readiness." width="100%">
+</picture>
 
 **Smart Medical Equipment Management & Coordination Platform**
 

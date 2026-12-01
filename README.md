@@ -84,7 +84,7 @@ Application Specialist with a background in Computer Science and experience in h
   <source media="(prefers-color-scheme: light)" srcset="./assets/technology/tools-5-light.svg">
   <img src="./assets/technology/tools-5-light.svg" alt="Flutter, Firebase, Wix, Vercel, VS Code, GitHub">
 </picture>
-
+<br>
 <br>
 <p align="left">
 <picture>

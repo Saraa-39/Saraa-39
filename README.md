@@ -8,6 +8,7 @@
 </picture>
 </div>
 
+<br>
 <p align="left">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/section-about-dark.svg">
@@ -20,7 +21,7 @@
 
 Application Specialist with a background in Computer Science and experience in healthcare IT, business requirements analysis, system implementation, and data analytics. Focused on transforming operational needs into practical, user-centered digital solutions.
 
-
+<br>
 <p align="left">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/section-expertise-dark.svg">
@@ -35,7 +36,7 @@ Application Specialist with a background in Computer Science and experience in h
 | **03 — Data & Analytics** | **04 — Healthcare Technology** |
 | Business intelligence · Visualization · Reporting | Digital health · Workflow design · Operational improvement |
 
-
+<br>
 <p align="left">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/section-technology-dark.svg">
@@ -84,7 +85,7 @@ Application Specialist with a background in Computer Science and experience in h
   <img src="./assets/technology/tools-5-light.svg" alt="Flutter, Firebase, Wix, Vercel, VS Code, GitHub">
 </picture>
 
-
+<br>
 <p align="left">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/section-projects-dark.svg">
@@ -111,7 +112,7 @@ An interactive prototype exploring equipment readiness validation, requests and 
 
 [Explore Live Demo](https://saraa-39.github.io/EquipSync/) · [View Source Code](https://github.com/Saraa-39/EquipSync)
 
-
+<br>
 <p align="left">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/section-connect-dark.svg">

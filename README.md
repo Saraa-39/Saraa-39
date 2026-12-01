@@ -4,7 +4,7 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/banners/header-light.svg">
   <img src="./assets/banners/header-light.svg" alt="Sarah Alamer — Business thinking. Technical execution." width="100%">
 </picture>
-</div>
+</div> 
 
 <p align="left">
 <picture>

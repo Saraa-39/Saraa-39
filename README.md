@@ -42,14 +42,16 @@ Application Specialist with a background in Computer Science and experience in h
   <img src="./tools-2-light.svg" alt="HTML, CSS, JavaScript, TypeScript, VS Code, GitHub">
 </picture>
 
+
 ---
 
 ### 04 / SELECTED WORK
 
-<a href="https://github.com/Saraa-39/EquipSync"><picture>
+<a href="https://github.com/Saraa-39/EquipSync">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./equipsync-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./equipsync-light.svg">
-  <img src="./equipsync-light.svg" alt="EquipSync — Beyond Availability. Built for Readiness." width="100%">
+  <img src="./equipsync-light.svg" alt="EquipSync" width="100%">
 </picture></a>
 
 **Smart Medical Equipment Management & Coordination Platform**
